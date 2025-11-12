@@ -1,0 +1,11 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="13.459213000000046">
+<testsuite name="dashboard.spec.ts" timestamp="2025-11-12T01:56:09.804Z" hostname="chrome" tests="1" failures="0" skipped="0" time="7.834" errors="0">
+<testcase name="UI End-to-End Test Flow › Certificate → Login → Dashboard → Dropdown → Download" classname="dashboard.spec.ts" time="7.834">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/dashboard-UI-End-to-End-Te-0b79c-board-→-Dropdown-→-Download-chrome/video.webm]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
