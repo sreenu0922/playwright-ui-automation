@@ -17,8 +17,7 @@ test.describe('UI End-to-End Test Flow', () => {
     await loginPage.login(env.username, env.password);
 
     await dashboardPage.navigateToSection('link ');
-    // await switchToNewTab(page);
-    // await loginPage.handleCertificatePopup();
+    
     await dropdownPage.selectDropdownValue('Transation', env.downloadDropdownOption);
     // await dropdownPage.downloadReport();
   });

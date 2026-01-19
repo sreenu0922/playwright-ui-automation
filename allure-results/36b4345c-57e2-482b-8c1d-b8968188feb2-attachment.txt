@@ -1,0 +1,6 @@
+resources [
+  { hour: 1, resources: {} },
+  { hour: 2, resources: {} },
+  { hour: 3, resources: {} },
+  { hour: 4, resources: {} }
+]

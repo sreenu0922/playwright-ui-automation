@@ -13,4 +13,9 @@ export class DropdownPage {
   async downloadReport() {
     await waitForFileDownload(this.page, 'Quarterly_Report.pdf');
   }
+  async clickMenu(page: Page, menuText: string) {
+    const menu = page.locator(`text=${menuText}`);
+    await menu.waitFor({ state: "visible" });
+    await menu.click();
+  }
 }

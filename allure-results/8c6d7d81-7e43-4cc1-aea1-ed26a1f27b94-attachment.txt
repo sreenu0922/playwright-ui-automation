@@ -1,0 +1,6 @@
+➡️ STEP: Open application
+✓ STEP PASSED: Open application
+➡️ STEP: Open new window
+✓ STEP PASSED: Open new window
+➡️ STEP: Work with iframe
+✓ STEP PASSED: Work with iframe

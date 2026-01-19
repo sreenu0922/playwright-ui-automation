@@ -1,0 +1,157 @@
+resources [
+  { hour: 1, solar: 0, ct: 70.3, cc: 104.45, nuclear: 106.01 },
+  { hour: 2, solar: 0, ct: 70.3, cc: 103.6, nuclear: 106.01 },
+  { hour: 3, solar: 0, ct: 70.3, cc: 101.9, nuclear: 106.01 },
+  { hour: 4, solar: 0, ct: 70.3, cc: 104.45, nuclear: 106.01 },
+  { hour: 5, solar: 0, ct: 70.3, cc: 92.9, nuclear: 106.01 },
+  { hour: 6, solar: 0, ct: 70.3, cc: 104.45, nuclear: 106.01 },
+  { hour: 7, solar: 0, ct: 70.3, cc: 104.45, nuclear: 106.01 },
+  { hour: 8, solar: 0, ct: 70.3, cc: 104.45, nuclear: 106.01 },
+  { hour: 9, solar: 0, ct: 70.3, cc: 93.81, nuclear: 106.01 },
+  { hour: 10, solar: 0, ct: 70.3, cc: 0, nuclear: 106.01 }
+]
+peakLoad [
+  {
+    hour: 1,
+    actualPeakLoad: 303.45,
+    peakForecast: 352.65,
+    percentError: 16,
+    delta: 49.2
+  },
+  {
+    hour: 2,
+    actualPeakLoad: 303.45,
+    peakForecast: 337.35,
+    percentError: 11,
+    delta: 33.9
+  },
+  {
+    hour: 3,
+    actualPeakLoad: 303.45,
+    peakForecast: 345.95,
+    percentError: 14,
+    delta: 42.5
+  },
+  {
+    hour: 4,
+    actualPeakLoad: 303.45,
+    peakForecast: 359.25,
+    percentError: 18,
+    delta: 55.8
+  },
+  {
+    hour: 5,
+    actualPeakLoad: 303.45,
+    peakForecast: 390.3,
+    percentError: 29,
+    delta: 86.85
+  },
+  {
+    hour: 6,
+    actualPeakLoad: 303.45,
+    peakForecast: 404.85,
+    percentError: 33,
+    delta: 101.4
+  },
+  {
+    hour: 7,
+    actualPeakLoad: 303.45,
+    peakForecast: 421.45,
+    percentError: 39,
+    delta: 118
+  },
+  {
+    hour: 8,
+    actualPeakLoad: 303.45,
+    peakForecast: 433.1,
+    percentError: 43,
+    delta: 129.65
+  },
+  {
+    hour: 9,
+    actualPeakLoad: 303.45,
+    peakForecast: 443.09,
+    percentError: 46,
+    delta: 139.64
+  },
+  {
+    hour: 10,
+    actualPeakLoad: 303.45,
+    peakForecast: 450.8,
+    percentError: 48,
+    delta: 147.35
+  }
+]
+hourlyLoad [
+  {
+    hour: 1,
+    actualLoad: 303.45,
+    forecastLoad: 346.2,
+    percentError: 14,
+    delta: 42.75
+  },
+  {
+    hour: 2,
+    actualLoad: 303.45,
+    forecastLoad: 332.6,
+    percentError: 10,
+    delta: 29.15
+  },
+  {
+    hour: 3,
+    actualLoad: 303.45,
+    forecastLoad: 341.7,
+    percentError: 13,
+    delta: 38.25
+  },
+  {
+    hour: 4,
+    actualLoad: 303.45,
+    forecastLoad: 351.2,
+    percentError: 16,
+    delta: 47.75
+  },
+  {
+    hour: 5,
+    actualLoad: 303.45,
+    forecastLoad: 380.6,
+    percentError: 25,
+    delta: 77.15
+  },
+  {
+    hour: 6,
+    actualLoad: 303.45,
+    forecastLoad: 395.2,
+    percentError: 30,
+    delta: 91.75
+  },
+  {
+    hour: 7,
+    actualLoad: 303.45,
+    forecastLoad: 415.2,
+    percentError: 37,
+    delta: 111.75
+  },
+  {
+    hour: 8,
+    actualLoad: 303.45,
+    forecastLoad: 432.1,
+    percentError: 42,
+    delta: 128.65
+  },
+  {
+    hour: 9,
+    actualLoad: 303.45,
+    forecastLoad: 437.8,
+    percentError: 44,
+    delta: 134.35
+  },
+  {
+    hour: 10,
+    actualLoad: 303.45,
+    forecastLoad: 445.1,
+    percentError: 47,
+    delta: 141.65
+  }
+]
+✅ Data saved in required format

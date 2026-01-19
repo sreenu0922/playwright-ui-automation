@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mock Resource Scheduling Table</title>
+  <style>
+    table { border-collapse: collapse; width: 100%; margin-bottom: 30px; }
+    th, td { border: 1px solid #999; padding: 6px; text-align: center; }
+    th { background: #f2a900; }
+    td.label { text-align: left; font-weight: bold; }
+    .hidden { display: none; }
+    .expand { cursor: pointer; font-weight: bold; }
+  </style>
+
+  <script>
+    function toggle(id) {
+      const el = document.getElementById(id);
+      el.style.display = el.style.display === "none" ? "table-row" : "none";
+    }
+  </script>
+</head>
+
+<body>
+
+<h2>Hourly Load (Flat Table)</h2>
+
+<table id="resources-table">
+  <tr>
+    <th>Hour</th>
+    <th>1</th><th>2</th><th>3</th><th>4</th>
+  </tr>
+
+  <tr>
+    <td class="label">Actual Hourly Load</td>
+    <td>303.45</td><td>303.45</td><td>303.45</td><td>303.45</td>
+  </tr>
+
+  <tr>
+    <td class="label">Hourly Forecast</td>
+    <td>339.00</td><td>330.00</td><td>337.60</td><td>354.70</td>
+  </tr>
+</table>
+
+<hr/>
+
+<h2>Resource Scheduling (Expandable + Child Table)</h2>
+
+<table id="resources-table">
+  <tr>
+    <th>Rsrcs</th>
+    <th>1</th><th>2</th><th>3</th><th>4</th>
+  </tr>
+
+  <!-- SOLAR -->
+  <tr>
+    <td class="label">
+      <span class="expand" onclick="toggle('solar-child')">+ SOLAR</span>
+    </td>
+    <td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td>
+  </tr>
+
+  <tr id="solar-child" class="hidden">
+    <td colspan="5">
+      <table class="innerTableSched">
+        <tr>
+          <td>Arlington 1 GP</td>
+          <td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td>
+        </tr>
+        <tr>
+          <td>Clay GP</td>
+          <td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- CT -->
+  <tr>
+    <td class="label">
+      <span class="expand" onclick="toggle('ct-child')">+ CT</span>
+    </td>
+    <td>70.30</td><td>70.30</td><td>70.30</td><td>70.30</td>
+  </tr>
+
+  <tr id="ct-child" class="hidden">
+    <td colspan="5">
+      <table class="innerTableSched">
+        <tr>
+          <td>Talbot 1</td>
+          <td>14.469</td><td>14.469</td><td>14.469</td><td>14.469</td>
+        </tr>
+        <tr>
+          <td>Talbot 2</td>
+          <td>16.541</td><td>16.541</td><td>16.541</td><td>16.541</td>
+        </tr>
+        <tr>
+          <td>Talbot 3</td>
+          <td>18.611</td><td>18.611</td><td>18.611</td><td>18.611</td>
+        </tr>
+        <tr>
+          <td>Talbot 4</td>
+          <td>20.683</td><td>20.683</td><td>20.683</td><td>20.683</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+<hr/>
+
+<h2>Pump Storage (Expandable + Inline Children)</h2>
+
+<table id="resources-table">
+  <tr>
+    <th>Rsrcs</th>
+    <th>1</th><th>2</th><th>3</th><th>4</th>
+  </tr>
+
+  <tr>
+    <td class="label">
+      <span class="expand" onclick="toggle('pump-inline')">+ PUMP_STORAGE</span>
+    </td>
+    <td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td>
+  </tr>
+
+  <tr id="pump-inline">
+    <td class="label">Gen Avail (MWHr)</td>
+    <td>180.99</td><td>180.99</td><td>180.99</td><td>180.99</td>
+  </tr>
+
+  <tr>
+    <td class="label">Pump Avail (MWHr)</td>
+    <td>108.61</td><td>108.61</td><td>108.61</td><td>108.61</td>
+  </tr>
+
+  <tr>
+    <td class="label">Net Head</td>
+    <td>672.29</td><td>672.29</td><td>672.29</td><td>672.29</td>
+  </tr>
+
+  <tr>
+    <td class="label">Pump/Gen</td>
+    <td>OFF</td><td>OFF</td><td>OFF</td><td>OFF</td>
+  </tr>
+
+  <tr>
+    <td class="label">Rocky 1</td>
+    <td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td>
+  </tr>
+</table>
+
+</body>
+</html>

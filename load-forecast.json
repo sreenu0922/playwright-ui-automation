@@ -1,0 +1,176 @@
+{
+  "member": "NEXTERA 5",
+  "forecastType": "Load Forecast",
+  "hourlyLoad": [
+    {
+      "hour": 301.45,
+      "actualLoad": 301.45,
+      "forecastLoad": 300,
+      "percentError": 0.48,
+      "delta": 1.45
+    },
+    {
+      "hour": 302.1,
+      "actualLoad": 302.1,
+      "forecastLoad": 301,
+      "percentError": 0.36,
+      "delta": 1.1
+    },
+    {
+      "hour": 303,
+      "actualLoad": 303,
+      "forecastLoad": 302.5,
+      "percentError": 0.17,
+      "delta": 0.5
+    },
+    {
+      "hour": 304.2,
+      "actualLoad": 304.2,
+      "forecastLoad": 303,
+      "percentError": 0.39,
+      "delta": 1.2
+    },
+    {
+      "hour": 305.1,
+      "actualLoad": 305.1,
+      "forecastLoad": 304,
+      "percentError": 0.36,
+      "delta": 1.1
+    },
+    {
+      "hour": 306,
+      "actualLoad": 306,
+      "forecastLoad": 305.5,
+      "percentError": 0.16,
+      "delta": 0.5
+    },
+    {
+      "hour": 300,
+      "actualLoad": null,
+      "forecastLoad": null,
+      "percentError": null,
+      "delta": null
+    },
+    {
+      "hour": 301,
+      "actualLoad": null,
+      "forecastLoad": null,
+      "percentError": null,
+      "delta": null
+    },
+    {
+      "hour": 302.5,
+      "actualLoad": null,
+      "forecastLoad": null,
+      "percentError": null,
+      "delta": null
+    },
+    {
+      "hour": 303,
+      "actualLoad": null,
+      "forecastLoad": null,
+      "percentError": null,
+      "delta": null
+    },
+    {
+      "hour": 304,
+      "actualLoad": null,
+      "forecastLoad": null,
+      "percentError": null,
+      "delta": null
+    },
+    {
+      "hour": 305.5,
+      "actualLoad": null,
+      "forecastLoad": null,
+      "percentError": null,
+      "delta": null
+    }
+  ],
+  "peakLoad": [
+    {
+      "hour": 301.45,
+      "actualPeakLoad": null,
+      "forecastPeakLoad": null,
+      "percentError": 0.48,
+      "delta": 1.45
+    },
+    {
+      "hour": 302.1,
+      "actualPeakLoad": null,
+      "forecastPeakLoad": null,
+      "percentError": 0.36,
+      "delta": 1.1
+    },
+    {
+      "hour": 303,
+      "actualPeakLoad": null,
+      "forecastPeakLoad": null,
+      "percentError": 0.17,
+      "delta": 0.5
+    },
+    {
+      "hour": 304.2,
+      "actualPeakLoad": null,
+      "forecastPeakLoad": null,
+      "percentError": 0.39,
+      "delta": 1.2
+    },
+    {
+      "hour": 305.1,
+      "actualPeakLoad": null,
+      "forecastPeakLoad": null,
+      "percentError": 0.36,
+      "delta": 1.1
+    },
+    {
+      "hour": 306,
+      "actualPeakLoad": null,
+      "forecastPeakLoad": null,
+      "percentError": 0.16,
+      "delta": 0.5
+    },
+    {
+      "hour": 300,
+      "actualPeakLoad": null,
+      "forecastPeakLoad": null,
+      "percentError": null,
+      "delta": null
+    },
+    {
+      "hour": 301,
+      "actualPeakLoad": null,
+      "forecastPeakLoad": null,
+      "percentError": null,
+      "delta": null
+    },
+    {
+      "hour": 302.5,
+      "actualPeakLoad": null,
+      "forecastPeakLoad": null,
+      "percentError": null,
+      "delta": null
+    },
+    {
+      "hour": 303,
+      "actualPeakLoad": null,
+      "forecastPeakLoad": null,
+      "percentError": null,
+      "delta": null
+    },
+    {
+      "hour": 304,
+      "actualPeakLoad": null,
+      "forecastPeakLoad": null,
+      "percentError": null,
+      "delta": null
+    },
+    {
+      "hour": 305.5,
+      "actualPeakLoad": null,
+      "forecastPeakLoad": null,
+      "percentError": null,
+      "delta": null
+    }
+  ]
+}

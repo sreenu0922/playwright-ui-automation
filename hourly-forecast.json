@@ -1,0 +1,30 @@
+[
+  {
+    "hour": 1,
+    "resources": {
+      "actual_hourly_load": 303.45,
+      "hourly_forecast": 339
+    }
+  },
+  {
+    "hour": 2,
+    "resources": {
+      "actual_hourly_load": 303.45,
+      "hourly_forecast": 330
+    }
+  },
+  {
+    "hour": 3,
+    "resources": {
+      "actual_hourly_load": 303.45,
+      "hourly_forecast": 337.6
+    }
+  },
+  {
+    "hour": 4,
+    "resources": {
+      "actual_hourly_load": 303.45,
+      "hourly_forecast": 354.7
+    }
+  }
+]

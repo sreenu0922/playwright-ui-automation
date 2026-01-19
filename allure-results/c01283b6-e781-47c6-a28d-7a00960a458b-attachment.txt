@@ -1,0 +1,22 @@
+[
+  {
+    "label": "actual_hourly_load",
+    "values": [
+      303.45,
+      303.45,
+      303.45,
+      303.45
+    ],
+    "children": []
+  },
+  {
+    "label": "hourly_forecast",
+    "values": [
+      339,
+      330,
+      337.6,
+      354.7
+    ],
+    "children": []
+  }
+]

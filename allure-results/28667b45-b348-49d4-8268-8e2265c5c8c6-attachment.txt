@@ -1,0 +1,12 @@
+➡️ STEP: Open application
+✓ STEP PASSED: Open application
+➡️ STEP: Open new window
+Clicked 'Click Here' link to open new window
+AutoUIContext: Switching to latest page with URL: https://the-internet.herokuapp.com/windows
+Current lastPage URL: https://the-internet.herokuapp.com/windows
+Number of open pages: 1
+Switched to new window
+AutoUIContext: Switching to latest page with URL: https://the-internet.herokuapp.com/windows
+Current lastPage URL: https://the-internet.herokuapp.com/windows
+Number of open pages: 1
+New Window Text: Opening a new window

@@ -1,0 +1,77 @@
+{
+  member: 'NEXTERA 5',
+  date: '2026-01-02',
+  hourlyLoad: [
+    {
+      hour: 1,
+      actualLoad: 303.45,
+      forecastLoad: 346.2,
+      percentError: 14,
+      delta: 42.75
+    },
+    {
+      hour: 2,
+      actualLoad: 303.45,
+      forecastLoad: 332.6,
+      percentError: 10,
+      delta: 29.15
+    },
+    {
+      hour: 3,
+      actualLoad: 303.45,
+      forecastLoad: 341.7,
+      percentError: 13,
+      delta: 38.25
+    },
+    {
+      hour: 4,
+      actualLoad: 303.45,
+      forecastLoad: 351.2,
+      percentError: 16,
+      delta: 47.75
+    },
+    {
+      hour: 5,
+      actualLoad: 303.45,
+      forecastLoad: 380.6,
+      percentError: 25,
+      delta: 77.15
+    },
+    {
+      hour: 6,
+      actualLoad: 303.45,
+      forecastLoad: 395.2,
+      percentError: 30,
+      delta: 91.75
+    },
+    {
+      hour: 7,
+      actualLoad: 303.45,
+      forecastLoad: 415.2,
+      percentError: 37,
+      delta: 111.75
+    },
+    {
+      hour: 8,
+      actualLoad: 303.45,
+      forecastLoad: 432.1,
+      percentError: 42,
+      delta: 128.65
+    },
+    {
+      hour: 9,
+      actualLoad: 303.45,
+      forecastLoad: 437.8,
+      percentError: 44,
+      delta: 134.35
+    },
+    {
+      hour: 10,
+      actualLoad: 303.45,
+      forecastLoad: 445.1,
+      percentError: 47,
+      delta: 141.65
+    }
+  ]
+}
+✅ Data saved in required format

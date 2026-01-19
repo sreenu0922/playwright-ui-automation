@@ -1,0 +1,49 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - heading "Resource Scheduling" [level=3] [ref=e2]
+  - table [ref=e3]:
+    - rowgroup [ref=e4]:
+      - row "Rsrcs 1 2 3 4 5 6 7 8" [ref=e5]:
+        - cell "Rsrcs" [ref=e6]
+        - cell "1" [ref=e7]
+        - cell "2" [ref=e8]
+        - cell "3" [ref=e9]
+        - cell "4" [ref=e10]
+        - cell "5" [ref=e11]
+        - cell "6" [ref=e12]
+        - cell "7" [ref=e13]
+        - cell "8" [ref=e14]
+    - rowgroup [ref=e15]:
+      - row "+CT 70.30 70.30 70.30 70.30 70.30 70.30 70.30 70.30" [ref=e16]:
+        - cell "+CT" [ref=e17]
+        - cell "70.30" [ref=e18]
+        - cell "70.30" [ref=e19]
+        - cell "70.30" [ref=e20]
+        - cell "70.30" [ref=e21]
+        - cell "70.30" [ref=e22]
+        - cell "70.30" [ref=e23]
+        - cell "70.30" [ref=e24]
+        - cell "70.30" [ref=e25]
+      - row "+CC 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00" [ref=e26]:
+        - cell "+CC" [ref=e27]
+        - cell "0.00" [ref=e28]
+        - cell "0.00" [ref=e29]
+        - cell "0.00" [ref=e30]
+        - cell "0.00" [ref=e31]
+        - cell "0.00" [ref=e32]
+        - cell "0.00" [ref=e33]
+        - cell "0.00" [ref=e34]
+        - cell "0.00" [ref=e35]
+      - row "+FOSSIL 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00" [ref=e36]:
+        - cell "+FOSSIL" [ref=e37]
+        - cell "0.00" [ref=e38]
+        - cell "0.00" [ref=e39]
+        - cell "0.00" [ref=e40]
+        - cell "0.00" [ref=e41]
+        - cell "0.00" [ref=e42]
+        - cell "0.00" [ref=e43]
+        - cell "0.00" [ref=e44]
+        - cell "0.00" [ref=e45]
+```

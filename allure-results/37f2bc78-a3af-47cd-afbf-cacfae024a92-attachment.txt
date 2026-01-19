@@ -1,0 +1,48 @@
+✅ Forecast extracted: {
+  member: 'NEXTERA 5',
+  date: '2026-01-02',
+  hourlyLoad: [
+    {
+      hour: 1,
+      actualLoad: 301.45,
+      forecastLoad: 300,
+      percentError: 0.48,
+      delta: 1.45
+    },
+    {
+      hour: 2,
+      actualLoad: 302.1,
+      forecastLoad: 301,
+      percentError: 0.36,
+      delta: 1.1
+    },
+    {
+      hour: 3,
+      actualLoad: 303,
+      forecastLoad: 302.5,
+      percentError: 0.17,
+      delta: 0.5
+    },
+    {
+      hour: 4,
+      actualLoad: 304.2,
+      forecastLoad: 303,
+      percentError: 0.39,
+      delta: 1.2
+    },
+    {
+      hour: 5,
+      actualLoad: 305.1,
+      forecastLoad: 304,
+      percentError: 0.36,
+      delta: 1.1
+    },
+    {
+      hour: 6,
+      actualLoad: 306,
+      forecastLoad: 305.5,
+      percentError: 0.16,
+      delta: 0.5
+    }
+  ]
+}

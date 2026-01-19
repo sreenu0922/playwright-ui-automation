@@ -1,9 +1,16 @@
-<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="13.459213000000046">
-<testsuite name="dashboard.spec.ts" timestamp="2025-11-12T01:56:09.804Z" hostname="chrome" tests="1" failures="0" skipped="0" time="7.834" errors="0">
-<testcase name="UI End-to-End Test Flow › Certificate → Login → Dashboard → Dropdown → Download" classname="dashboard.spec.ts" time="7.834">
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="4.307494000000006">
+<testsuite name="table/hourlyForecastExtract.spec.ts" timestamp="2026-01-12T03:39:32.898Z" hostname="chrome" tests="1" failures="0" skipped="0" time="1.402" errors="0">
+<testcase name="Save hourly forecast in required format" classname="table/hourlyForecastExtract.spec.ts" time="1.402">
 <system-out>
-<![CDATA[
-[[ATTACHMENT|../test-results/dashboard-UI-End-to-End-Te-0b79c-board-→-Dropdown-→-Download-chrome/video.webm]]
+<![CDATA[[90mundefined[39m
+resources [
+  { hour: [33m1[39m, resources: {} },
+  { hour: [33m2[39m, resources: {} },
+  { hour: [33m3[39m, resources: {} },
+  { hour: [33m4[39m, resources: {} }
+]
+
+[[ATTACHMENT|../test-results/table-hourlyForecastExtrac-82d83-forecast-in-required-format-chrome/video.webm]]
 ]]>
 </system-out>
 </testcase>

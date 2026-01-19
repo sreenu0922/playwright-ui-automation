@@ -1,0 +1,239 @@
+resources [
+  {
+    hour: 1,
+    resources: { solar: 0, ct: 70.3, cc: 104.45, nuclear: 106.01 }
+  },
+  {
+    hour: 2,
+    resources: { solar: 0, ct: 70.3, cc: 103.6, nuclear: 106.01 }
+  },
+  {
+    hour: 3,
+    resources: { solar: 0, ct: 70.3, cc: 101.9, nuclear: 106.01 }
+  },
+  {
+    hour: 4,
+    resources: { solar: 0, ct: 70.3, cc: 104.45, nuclear: 106.01 }
+  },
+  {
+    hour: 5,
+    resources: { solar: 0, ct: 70.3, cc: 92.9, nuclear: 106.01 }
+  },
+  {
+    hour: 6,
+    resources: { solar: 0, ct: 70.3, cc: 104.45, nuclear: 106.01 }
+  },
+  {
+    hour: 7,
+    resources: { solar: 0, ct: 70.3, cc: 104.45, nuclear: 106.01 }
+  },
+  {
+    hour: 8,
+    resources: { solar: 0, ct: 70.3, cc: 104.45, nuclear: 106.01 }
+  },
+  {
+    hour: 9,
+    resources: { solar: 0, ct: 70.3, cc: 93.81, nuclear: 106.01 }
+  },
+  {
+    hour: 10,
+    resources: { solar: 0, ct: 70.3, cc: 0, nuclear: 106.01 }
+  }
+]
+peakLoad [
+  {
+    hour: 1,
+    resources: {
+      actual_peak_load: 303.45,
+      peak_forecast: 352.65,
+      '%_error': 16,
+      delta: 49.2
+    }
+  },
+  {
+    hour: 2,
+    resources: {
+      actual_peak_load: 303.45,
+      peak_forecast: 337.35,
+      '%_error': 11,
+      delta: 33.9
+    }
+  },
+  {
+    hour: 3,
+    resources: {
+      actual_peak_load: 303.45,
+      peak_forecast: 345.95,
+      '%_error': 14,
+      delta: 42.5
+    }
+  },
+  {
+    hour: 4,
+    resources: {
+      actual_peak_load: 303.45,
+      peak_forecast: 359.25,
+      '%_error': 18,
+      delta: 55.8
+    }
+  },
+  {
+    hour: 5,
+    resources: {
+      actual_peak_load: 303.45,
+      peak_forecast: 390.3,
+      '%_error': 29,
+      delta: 86.85
+    }
+  },
+  {
+    hour: 6,
+    resources: {
+      actual_peak_load: 303.45,
+      peak_forecast: 404.85,
+      '%_error': 33,
+      delta: 101.4
+    }
+  },
+  {
+    hour: 7,
+    resources: {
+      actual_peak_load: 303.45,
+      peak_forecast: 421.45,
+      '%_error': 39,
+      delta: 118
+    }
+  },
+  {
+    hour: 8,
+    resources: {
+      actual_peak_load: 303.45,
+      peak_forecast: 433.1,
+      '%_error': 43,
+      delta: 129.65
+    }
+  },
+  {
+    hour: 9,
+    resources: {
+      actual_peak_load: 303.45,
+      peak_forecast: 443.09,
+      '%_error': 46,
+      delta: 139.64
+    }
+  },
+  {
+    hour: 10,
+    resources: {
+      actual_peak_load: 303.45,
+      peak_forecast: 450.8,
+      '%_error': 48,
+      delta: 147.35
+    }
+  }
+]
+hourlyLoad [
+  {
+    hour: 1,
+    resources: {
+      actual_hourly_load: 303.45,
+      hourly_forecast: 346.2,
+      '%_error': 14,
+      delta: 42.75
+    }
+  },
+  {
+    hour: 2,
+    resources: {
+      actual_hourly_load: 303.45,
+      hourly_forecast: 332.6,
+      '%_error': 10,
+      delta: 29.15
+    }
+  },
+  {
+    hour: 3,
+    resources: {
+      actual_hourly_load: 303.45,
+      hourly_forecast: 341.7,
+      '%_error': 13,
+      delta: 38.25
+    }
+  },
+  {
+    hour: 4,
+    resources: {
+      actual_hourly_load: 303.45,
+      hourly_forecast: 351.2,
+      '%_error': 16,
+      delta: 47.75
+    }
+  },
+  {
+    hour: 5,
+    resources: {
+      actual_hourly_load: 303.45,
+      hourly_forecast: 380.6,
+      '%_error': 25,
+      delta: 77.15
+    }
+  },
+  {
+    hour: 6,
+    resources: {
+      actual_hourly_load: 303.45,
+      hourly_forecast: 395.2,
+      '%_error': 30,
+      delta: 91.75
+    }
+  },
+  {
+    hour: 7,
+    resources: {
+      actual_hourly_load: 303.45,
+      hourly_forecast: 415.2,
+      '%_error': 37,
+      delta: 111.75
+    }
+  },
+  {
+    hour: 8,
+    resources: {
+      actual_hourly_load: 303.45,
+      hourly_forecast: 432.1,
+      '%_error': 42,
+      delta: 128.65
+    }
+  },
+  {
+    hour: 9,
+    resources: {
+      actual_hourly_load: 303.45,
+      hourly_forecast: 437.8,
+      '%_error': 44,
+      delta: 134.35
+    }
+  },
+  {
+    hour: 10,
+    resources: {
+      actual_hourly_load: 303.45,
+      hourly_forecast: 445.1,
+      '%_error': 47,
+      delta: 141.65
+    }
+  }
+]
+Cumulative Gas Usage Total (MW Hours) [
+  { hour: 1, resources: { cc: 104.448, ct: 0 } },
+  { hour: 2, resources: { cc: 208.049, ct: 0 } },
+  { hour: 3, resources: { cc: 309.95, ct: 0 } },
+  { hour: 4, resources: { cc: 414.398, ct: 0 } },
+  { hour: 5, resources: { cc: 507.293, ct: 0 } },
+  { hour: 6, resources: { cc: 611.741, ct: 0 } },
+  { hour: 7, resources: { cc: 716.189, ct: 0 } },
+  { hour: 8, resources: { cc: 820.637, ct: 0 } },
+  { hour: 9, resources: { cc: 860.448, ct: 0 } },
+  { hour: 10, resources: { cc: 860.448, ct: 0 } }
+]
+✅ Data saved in required format

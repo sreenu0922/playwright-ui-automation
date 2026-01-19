@@ -1,0 +1,5 @@
+✅ TABLE FOUND: #resources-table
+🕒 HOURS: [ 1, 2, 3, 4 ]
+
+==============================
+🔍 Processing: Arlington 1 GP

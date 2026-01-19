@@ -1,0 +1,1 @@
+✅ Forecast data saved as JSON

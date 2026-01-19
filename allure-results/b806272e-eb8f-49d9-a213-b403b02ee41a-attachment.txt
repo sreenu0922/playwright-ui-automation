@@ -1,0 +1,518 @@
+✅ TABLE FOUND
+TOTAL ROWS IN TABLE: 6
+🕒 DETECTED HOURS: [
+  1, 2, 3, 4,  5,
+  6, 7, 8, 9, 10
+]
+
+==============================
+🔍 LOOKING FOR LABEL: SOLAR
+✅ MATCHED ROW FIRST CELL: locator('#resources-table').locator('tr').filter({ hasText: 'SOLAR' }).first().locator('td')
+TD COUNT: 11
+FLAT VALUES: [
+  0, 0, 0, 0, 0,
+  0, 0, 0, 0, 0
+]
+IS EXPANDABLE: false
+
+==============================
+🔍 LOOKING FOR LABEL: CT
+✅ MATCHED ROW FIRST CELL: locator('#resources-table').locator('tr').filter({ hasText: 'CT' }).first().locator('td')
+TD COUNT: 11
+FLAT VALUES: [
+  70.3, 70.3, 70.3,
+  70.3, 70.3, 70.3,
+  70.3, 70.3, 70.3,
+  70.3
+]
+IS EXPANDABLE: false
+
+🧩 FINAL ROW DATA: {
+  "solar": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "ct": [
+    70.3,
+    70.3,
+    70.3,
+    70.3,
+    70.3,
+    70.3,
+    70.3,
+    70.3,
+    70.3,
+    70.3
+  ]
+}
+
+✅ FINAL OUTPUT SAMPLE: {
+  "hour": 1,
+  "solar": 0,
+  "ct": 70.3
+}
+resources [
+  { hour: 1, solar: 0, ct: 70.3 },
+  { hour: 2, solar: 0, ct: 70.3 },
+  { hour: 3, solar: 0, ct: 70.3 },
+  { hour: 4, solar: 0, ct: 70.3 },
+  { hour: 5, solar: 0, ct: 70.3 },
+  { hour: 6, solar: 0, ct: 70.3 },
+  { hour: 7, solar: 0, ct: 70.3 },
+  { hour: 8, solar: 0, ct: 70.3 },
+  { hour: 9, solar: 0, ct: 70.3 },
+  { hour: 10, solar: 0, ct: 70.3 }
+]
+✅ TABLE FOUND
+TOTAL ROWS IN TABLE: 5
+🕒 DETECTED HOURS: [
+  1, 2, 3, 4,  5,
+  6, 7, 8, 9, 10
+]
+
+==============================
+🔍 LOOKING FOR LABEL: Actual Peak Load
+✅ MATCHED ROW FIRST CELL: locator('#peak-load-table').locator('tr').filter({ hasText: 'Actual Peak Load' }).first().locator('td')
+TD COUNT: 11
+FLAT VALUES: [
+  303.45, 303.45,
+  303.45, 303.45,
+  303.45, 303.45,
+  303.45, 303.45,
+  303.45, 303.45
+]
+IS EXPANDABLE: false
+
+==============================
+🔍 LOOKING FOR LABEL: Peak Forecast
+✅ MATCHED ROW FIRST CELL: locator('#peak-load-table').locator('tr').filter({ hasText: 'Peak Forecast' }).first().locator('td')
+TD COUNT: 11
+FLAT VALUES: [
+  352.65, 337.35,
+  345.95, 359.25,
+   390.3, 404.85,
+  421.45,  433.1,
+  443.09,  450.8
+]
+IS EXPANDABLE: false
+
+==============================
+🔍 LOOKING FOR LABEL: % Error
+✅ MATCHED ROW FIRST CELL: locator('#peak-load-table').locator('tr').filter({ hasText: '% Error' }).first().locator('td')
+TD COUNT: 11
+FLAT VALUES: [
+  16, 11, 14, 18, 29,
+  33, 39, 43, 46, 48
+]
+IS EXPANDABLE: false
+
+==============================
+🔍 LOOKING FOR LABEL: Delta
+✅ MATCHED ROW FIRST CELL: locator('#peak-load-table').locator('tr').filter({ hasText: 'Delta' }).first().locator('td')
+TD COUNT: 11
+FLAT VALUES: [
+    49.2,   33.9,   42.5,
+    55.8,  86.85,  101.4,
+     118, 129.65, 139.64,
+  147.35
+]
+IS EXPANDABLE: false
+
+🧩 FINAL ROW DATA: {
+  "actualPeakLoad": [
+    303.45,
+    303.45,
+    303.45,
+    303.45,
+    303.45,
+    303.45,
+    303.45,
+    303.45,
+    303.45,
+    303.45
+  ],
+  "peakForecast": [
+    352.65,
+    337.35,
+    345.95,
+    359.25,
+    390.3,
+    404.85,
+    421.45,
+    433.1,
+    443.09,
+    450.8
+  ],
+  "percentError": [
+    16,
+    11,
+    14,
+    18,
+    29,
+    33,
+    39,
+    43,
+    46,
+    48
+  ],
+  "delta": [
+    49.2,
+    33.9,
+    42.5,
+    55.8,
+    86.85,
+    101.4,
+    118,
+    129.65,
+    139.64,
+    147.35
+  ]
+}
+
+✅ FINAL OUTPUT SAMPLE: {
+  "hour": 1,
+  "actualPeakLoad": 303.45,
+  "peakForecast": 352.65,
+  "percentError": 16,
+  "delta": 49.2
+}
+peakLoad [
+  {
+    hour: 1,
+    actualPeakLoad: 303.45,
+    peakForecast: 352.65,
+    percentError: 16,
+    delta: 49.2
+  },
+  {
+    hour: 2,
+    actualPeakLoad: 303.45,
+    peakForecast: 337.35,
+    percentError: 11,
+    delta: 33.9
+  },
+  {
+    hour: 3,
+    actualPeakLoad: 303.45,
+    peakForecast: 345.95,
+    percentError: 14,
+    delta: 42.5
+  },
+  {
+    hour: 4,
+    actualPeakLoad: 303.45,
+    peakForecast: 359.25,
+    percentError: 18,
+    delta: 55.8
+  },
+  {
+    hour: 5,
+    actualPeakLoad: 303.45,
+    peakForecast: 390.3,
+    percentError: 29,
+    delta: 86.85
+  },
+  {
+    hour: 6,
+    actualPeakLoad: 303.45,
+    peakForecast: 404.85,
+    percentError: 33,
+    delta: 101.4
+  },
+  {
+    hour: 7,
+    actualPeakLoad: 303.45,
+    peakForecast: 421.45,
+    percentError: 39,
+    delta: 118
+  },
+  {
+    hour: 8,
+    actualPeakLoad: 303.45,
+    peakForecast: 433.1,
+    percentError: 43,
+    delta: 129.65
+  },
+  {
+    hour: 9,
+    actualPeakLoad: 303.45,
+    peakForecast: 443.09,
+    percentError: 46,
+    delta: 139.64
+  },
+  {
+    hour: 10,
+    actualPeakLoad: 303.45,
+    peakForecast: 450.8,
+    percentError: 48,
+    delta: 147.35
+  }
+]
+✅ TABLE FOUND
+TOTAL ROWS IN TABLE: 5
+🕒 DETECTED HOURS: [
+  1, 2, 3, 4,  5,
+  6, 7, 8, 9, 10
+]
+
+==============================
+🔍 LOOKING FOR LABEL: Actual Hourly Load
+✅ MATCHED ROW FIRST CELL: locator('#forecastTable').locator('tr').filter({ hasText: 'Actual Hourly Load' }).first().locator('td')
+TD COUNT: 11
+FLAT VALUES: [
+  303.45, 303.45,
+  303.45, 303.45,
+  303.45, 303.45,
+  303.45, 303.45,
+  303.45, 303.45
+]
+IS EXPANDABLE: false
+
+==============================
+🔍 LOOKING FOR LABEL: Hourly Forecast
+✅ MATCHED ROW FIRST CELL: locator('#forecastTable').locator('tr').filter({ hasText: 'Hourly Forecast' }).first().locator('td')
+TD COUNT: 11
+FLAT VALUES: [
+  346.2, 332.6, 341.7,
+  351.2, 380.6, 395.2,
+  415.2, 432.1, 437.8,
+  445.1
+]
+IS EXPANDABLE: false
+
+==============================
+🔍 LOOKING FOR LABEL: % Error
+✅ MATCHED ROW FIRST CELL: locator('#forecastTable').locator('tr').filter({ hasText: '% Error' }).first().locator('td')
+TD COUNT: 11
+FLAT VALUES: [
+  14, 10, 13, 16, 25,
+  30, 37, 42, 44, 47
+]
+IS EXPANDABLE: false
+
+==============================
+🔍 LOOKING FOR LABEL: Delta
+✅ MATCHED ROW FIRST CELL: locator('#forecastTable').locator('tr').filter({ hasText: 'Delta' }).first().locator('td')
+TD COUNT: 11
+FLAT VALUES: [
+   42.75,  29.15,
+   38.25,  47.75,
+   77.15,  91.75,
+  111.75, 128.65,
+  134.35, 141.65
+]
+IS EXPANDABLE: false
+
+🧩 FINAL ROW DATA: {
+  "actualLoad": [
+    303.45,
+    303.45,
+    303.45,
+    303.45,
+    303.45,
+    303.45,
+    303.45,
+    303.45,
+    303.45,
+    303.45
+  ],
+  "forecastLoad": [
+    346.2,
+    332.6,
+    341.7,
+    351.2,
+    380.6,
+    395.2,
+    415.2,
+    432.1,
+    437.8,
+    445.1
+  ],
+  "percentError": [
+    14,
+    10,
+    13,
+    16,
+    25,
+    30,
+    37,
+    42,
+    44,
+    47
+  ],
+  "delta": [
+    42.75,
+    29.15,
+    38.25,
+    47.75,
+    77.15,
+    91.75,
+    111.75,
+    128.65,
+    134.35,
+    141.65
+  ]
+}
+
+✅ FINAL OUTPUT SAMPLE: {
+  "hour": 1,
+  "actualLoad": 303.45,
+  "forecastLoad": 346.2,
+  "percentError": 14,
+  "delta": 42.75
+}
+hourlyLoad [
+  {
+    hour: 1,
+    actualLoad: 303.45,
+    forecastLoad: 346.2,
+    percentError: 14,
+    delta: 42.75
+  },
+  {
+    hour: 2,
+    actualLoad: 303.45,
+    forecastLoad: 332.6,
+    percentError: 10,
+    delta: 29.15
+  },
+  {
+    hour: 3,
+    actualLoad: 303.45,
+    forecastLoad: 341.7,
+    percentError: 13,
+    delta: 38.25
+  },
+  {
+    hour: 4,
+    actualLoad: 303.45,
+    forecastLoad: 351.2,
+    percentError: 16,
+    delta: 47.75
+  },
+  {
+    hour: 5,
+    actualLoad: 303.45,
+    forecastLoad: 380.6,
+    percentError: 25,
+    delta: 77.15
+  },
+  {
+    hour: 6,
+    actualLoad: 303.45,
+    forecastLoad: 395.2,
+    percentError: 30,
+    delta: 91.75
+  },
+  {
+    hour: 7,
+    actualLoad: 303.45,
+    forecastLoad: 415.2,
+    percentError: 37,
+    delta: 111.75
+  },
+  {
+    hour: 8,
+    actualLoad: 303.45,
+    forecastLoad: 432.1,
+    percentError: 42,
+    delta: 128.65
+  },
+  {
+    hour: 9,
+    actualLoad: 303.45,
+    forecastLoad: 437.8,
+    percentError: 44,
+    delta: 134.35
+  },
+  {
+    hour: 10,
+    actualLoad: 303.45,
+    forecastLoad: 445.1,
+    percentError: 47,
+    delta: 141.65
+  }
+]
+✅ TABLE FOUND
+TOTAL ROWS IN TABLE: 3
+🕒 DETECTED HOURS: [
+  1, 2, 3, 4,  5,
+  6, 7, 8, 9, 10
+]
+
+==============================
+🔍 LOOKING FOR LABEL: CT
+✅ MATCHED ROW FIRST CELL: locator('#cumulative-gas-usage-table').locator('tr').filter({ hasText: 'CT' }).first().locator('td')
+TD COUNT: 11
+FLAT VALUES: [
+  0, 0, 0, 0, 0,
+  0, 0, 0, 0, 0
+]
+IS EXPANDABLE: false
+
+==============================
+🔍 LOOKING FOR LABEL: CC
+✅ MATCHED ROW FIRST CELL: locator('#cumulative-gas-usage-table').locator('tr').filter({ hasText: 'CC' }).first().locator('td')
+TD COUNT: 11
+FLAT VALUES: [
+  104.448, 208.049,
+   309.95, 414.398,
+  507.293, 611.741,
+  716.189, 820.637,
+  860.448, 860.448
+]
+IS EXPANDABLE: false
+
+🧩 FINAL ROW DATA: {
+  "ct": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "cc": [
+    104.448,
+    208.049,
+    309.95,
+    414.398,
+    507.293,
+    611.741,
+    716.189,
+    820.637,
+    860.448,
+    860.448
+  ]
+}
+
+✅ FINAL OUTPUT SAMPLE: {
+  "hour": 1,
+  "ct": 0,
+  "cc": 104.448
+}
+Cumulative Gas Usage Total (MW Hours) [
+  { hour: 1, ct: 0, cc: 104.448 },
+  { hour: 2, ct: 0, cc: 208.049 },
+  { hour: 3, ct: 0, cc: 309.95 },
+  { hour: 4, ct: 0, cc: 414.398 },
+  { hour: 5, ct: 0, cc: 507.293 },
+  { hour: 6, ct: 0, cc: 611.741 },
+  { hour: 7, ct: 0, cc: 716.189 },
+  { hour: 8, ct: 0, cc: 820.637 },
+  { hour: 9, ct: 0, cc: 860.448 },
+  { hour: 10, ct: 0, cc: 860.448 }
+]
+✅ Data saved in required format

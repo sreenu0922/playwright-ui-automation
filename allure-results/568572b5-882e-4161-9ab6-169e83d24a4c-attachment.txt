@@ -1,0 +1,5 @@
+➡️ STEP: Open application
+✓ STEP PASSED: Open application
+➡️ STEP: Open new window
+Switched to new window
+New Window Text: Opening a new window

@@ -11,6 +11,9 @@ export default defineConfig({
     ['html', { open: 'never' }]
   ],
   use: {
+    
+    baseURL: "https://the-internet.herokuapp.com",
+    
     headless: false,
     viewport: { width: 1366, height: 768 },
     screenshot: 'only-on-failure',

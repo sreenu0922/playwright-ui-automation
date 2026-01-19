@@ -1,0 +1,6 @@
+resources [
+  { hour: 1, solar: 303.45, ct: 339 },
+  { hour: 2, solar: 303.45, ct: 330 },
+  { hour: 3, solar: 303.45, ct: 337.6 },
+  { hour: 4, solar: 303.45, ct: 354.7 }
+]

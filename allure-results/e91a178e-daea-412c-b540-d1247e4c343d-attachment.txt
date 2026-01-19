@@ -1,0 +1,23 @@
+{
+  member: 'NEXTERA 5',
+  date: '2026-01-02',
+  data: {
+    hourlyLoad: [
+      [Object], [Object],
+      [Object], [Object],
+      [Object], [Object],
+      [Object], [Object],
+      [Object], [Object],
+      [Object], [Object]
+    ],
+    peakLoad: [
+      [Object], [Object],
+      [Object], [Object],
+      [Object], [Object],
+      [Object], [Object],
+      [Object], [Object],
+      [Object], [Object]
+    ]
+  }
+}
+✅ Forecast data saved as JSON

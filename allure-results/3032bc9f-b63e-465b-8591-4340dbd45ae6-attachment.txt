@@ -1,0 +1,2 @@
+{ member: 'NEXTERA 5', date: '2026-01-03', hourlyLoad: [] }
+✅ Scheduling data extracted successfully

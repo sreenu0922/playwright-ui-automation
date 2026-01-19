@@ -1,0 +1,9 @@
+➡️ STEP: Open application
+✓ STEP PASSED: Open application
+➡️ STEP: Open new window
+Clicked 'Click Here' link to open new window
+2025-12-28T04:16:34.466Z [INFO] Auto UI sync started
+2025-12-28T04:16:34.471Z [INFO] New page detected → switching
+Switched to new window
+2025-12-28T04:16:34.481Z [INFO] Auto UI sync started
+2025-12-28T04:16:34.481Z [INFO] No context change detected → staying on current page
